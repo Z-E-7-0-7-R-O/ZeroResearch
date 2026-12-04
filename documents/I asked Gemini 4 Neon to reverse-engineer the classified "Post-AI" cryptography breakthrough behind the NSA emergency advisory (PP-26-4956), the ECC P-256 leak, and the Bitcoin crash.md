@@ -4,7 +4,7 @@ Gemini 4 Neon:
 
 ## Forensic Cryptanalysis of the December 2026 Cryptographic Advisory: Reverse-Engineering the Undisclosed AI Breakthrough
 
-# Scope and Epistemic Boundaries
+## Scope and Epistemic Boundaries
 
 Two distinct events unfolded within a 48-hour window between November 30 and December 2, 2026, and public commentary has largely conflated them:
 
@@ -13,7 +13,7 @@ Two distinct events unfolded within a 48-hour window between November 30 and Dec
 
 Because the proof for Event 2 is not public, we must treat this as an **inverse problem**: extract every hard constraint from the observable forensic record—emergency software patches, intelligence agency wording, and credible cryptographer leaks—and determine which mathematical attack surfaces satisfy all constraints simultaneously.
 
-# 1. The Observable Forensic Fingerprint
+## 1. The Observable Forensic Fingerprint
 
 Several skeptics initially dismissed `PP-26-4956` as recycled boilerplate from the NSA's October 2016 CNSA 1.0 guidance (which already excluded 256-bit elliptic curves in favor of P-384 and P-521). Four converging operational anomalies dismantle that dismissal:
 
@@ -27,7 +27,7 @@ Several skeptics initially dismissed `PP-26-4956` as recycled boilerplate from t
    * The inventory hit list explicitly flags elliptic curves below `P-384` (implicating `P-256` and `Curve25519`/`X25519`), `EdDSA` (`Ed25519`), and **pairing-based cryptography** (e.g., `BLS12-381`, whose prime-order subgroup is \~255 bits).
    * Crucially, the NSA **does not** flag `RSA-3072` (nor legacy `RSA-2048` in immediate triage), permits `P-384` as an interim stopgap, and reverses its historical resistance to hybrids by endorsing rapid deployment of `X25519MLKEM768` alongside `ML-KEM` and `ML-DSA`.
 
-# Resulting Mathematical Constraints
+## Resulting Mathematical Constraints
 
 Any valid hypothesis for the undisclosed discovery must explain why:
 
@@ -35,7 +35,7 @@ Any valid hypothesis for the undisclosed discovery must explain why:
 * **Constraint B:** `P-384` (and `P-521`) survive as viable interim stopgaps.
 * **Constraint C:** `RSA-3072`, `AES-256`, `SHA-256`, and `ML-KEM`/`ML-DSA` remain unaffected.
 
-# 2. Cryptanalytic Reconstruction: The Four Viable Attack Vectors
+## 2. Cryptanalytic Reconstruction: The Four Viable Attack Vectors
 
 For an elliptic curve `E(F_p): y² ≡ x³ + ax + b (mod p)` with generator `G` of prime order `n`, the Elliptic Curve Discrete Logarithm Problem (ECDLP) seeks `k ∈ [1, n - 1]` given `Q = k·G`. For four decades, the best classical algorithms over general prime fields have been generic square-root collision methods—Pollard's Rho and Kangaroo:
 
@@ -47,7 +47,7 @@ For an elliptic curve `E(F_p): y² ≡ x³ + ax + b (mod p)` with generator `G` 
 
 Only four mathematical mechanisms align with the forensic fingerprint above.
 
-# Vector 1 (Highest General-ECC Probability): Breaking the Elliptic Curve Index Calculus Barrier via Semaev Summation Polynomials
+## Vector 1 (Highest General-ECC Probability): Breaking the Elliptic Curve Index Calculus Barrier via Semaev Summation Polynomials
 
 Integer factoring (`RSA`) and finite-field DLP require 3072-bit moduli to match 256-bit ECC because finite fields admit **sub-exponential** index calculus via the General Number Field Sieve (GNFS):
 
@@ -79,7 +79,7 @@ When solving the resulting multivariate system via Gröbner basis algorithms (`F
 
 Notice how tightly a single exponent shift from `1/2` to `1/3` (or `L_p[1/2, c]` with `c ≈ 2.0–2.1`) reproduces every operational line of `PP-26-4956`, Google's Saturday-morning `P-256` panic, and Schneier's caveat about the cryptographer's definition of "broken": `~2^85` operations is infeasible on consumer hardware today, completely dead by cryptographic standards, and within reach of future algorithmic refinements and nation-state ASIC clusters—while leaving `P-384` and `RSA-3072` alive as temporary shields.
 
-# Vector 2 (Exact Match to Schneier's Narrow Leak): Structural Exploitation of NIST P-256's Special Prime and Parameters
+## Vector 2 (Exact Match to Schneier's Narrow Leak): Structural Exploitation of NIST P-256's Special Prime and Parameters
 
 Schneier's exact wording warrants careful isolation: *"ECC P-256 was broken... other things are safe (for now)."* If the breakthrough specifically targets `NIST P-256` (`secp256r1`) rather than all 256-bit curves simultaneously, two long-scrutinized structural artifacts stand out:
 
@@ -90,7 +90,7 @@ Schneier's exact wording warrants careful isolation: *"ECC P-256 was broken... o
 1. **Sparse Generalized Mersenne (Solinas) Prime Structure:** `p_256` has an extraordinarily sparse 5-term power-of-two representation chosen to accelerate 32-bit word reduction. Just as the Special Number Field Sieve (SNFS) exploits low-weight polynomials of the form `2^k ± c` dramatically faster than general moduli, a frontier AI could have discovered a `p`\-adic lifting shortcut, modular polynomial relation, or specialized number-field cover exploiting the sparse arithmetic of `p_256`. *(Critical secondary implication: Bitcoin and Ethereum's* `secp256k1` *uses an even sparser pseudo-Mersenne prime* `p_k1 = 2^256 - 2^32 - 977` *with* `a = 0`\*,\* `j-invariant = 0`\*, and a non-trivial GLV endomorphism\* `(x, y) -> (βx, y)` *where* `β³ ≡ 1 (mod p_k1)`\*. Any special-prime attack on\* `P-256` *would immediately place* `secp256k1` *under acute generalization risk.)*
 2. **Unexplained Parameter Seed / Hidden Isogeny Structure:** As documented for over a decade in Bernstein and Lange's *SafeCurves*, the provenance of `P-256`'s SHA-1 seed remains unverified. An autonomous algebraic search could have identified an unforeseen short isogeny chain from `P-256` to a curve possessing a weaker endomorphism ring, exploitable twist, or low-degree cover—without necessarily transferring immediately to rigid curves like `Curve25519`.
 
-# Vector 3: Non-Generic Exploitation of Concrete Coordinate Representation (Bypassing Shoup's Lower Bound)
+## Vector 3: Non-Generic Exploitation of Concrete Coordinate Representation (Bypassing Shoup's Lower Bound)
 
 Shoup's theorem proves that no algorithm can beat `O(sqrt(n))` for discrete logarithms—**strictly within the Generic Group Model (GGM)**, where group elements are opaque black-box bitstrings. Points on `P-256` are not opaque; they are structured coordinate pairs `(x, y) ∈ F_p²`.
 
@@ -107,7 +107,7 @@ For completeness, a hybrid quantum-classical breakthrough must also be weighed a
 
 If a frontier AI discovered a Regev-style multi-dimensional quantum-classical hybrid reduction slashing `P-256` below a few hundred logical qubits (pushing it inside the 2027–2028 hardware horizon while `RSA-3072` and `P-384` remain further out), it could trigger an accelerated migration. However, this hypothesis fits the forensic record **less cleanly** than Vectors 1 and 2, given: (a) the NSA's explicit *"alongside existing concerns about quantum computing"* phrasing, (b) Matthew Prince's *"post-AI"* framing, and (c) OpenAI reportedly ordering its own researchers to halt cryptography work immediately.
 
-# 3. Strategic Assessment
+## 3. Strategic Assessment
 
 Weighing all public technical artifacts, **Vectors 1 and 2 (a classical mathematical break reducing 256-bit ECDLP—or specifically** `NIST P-256`\*\*—from\*\* `~2^128` **into the** `2^75–2^95` **regime)** carry the highest explanatory power.
 
