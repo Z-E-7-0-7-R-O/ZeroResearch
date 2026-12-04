@@ -2,7 +2,7 @@
 
 Gemini 4 Neon:
 
-### Forensic Cryptanalysis of the December 2026 Cryptographic Advisory: Reverse-Engineering the Undisclosed AI Breakthrough
+## Forensic Cryptanalysis of the December 2026 Cryptographic Advisory: Reverse-Engineering the Undisclosed AI Breakthrough
 
 # Scope and Epistemic Boundaries
 
