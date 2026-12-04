@@ -1,4 +1,6 @@
+from html import escape
 from pathlib import Path
+from urllib.parse import quote
 import re
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -8,6 +10,7 @@ README_PATH = ROOT / "README.md"
 START_MARKER = "<!-- ARCHIVE_START -->"
 END_MARKER = "<!-- ARCHIVE_END -->"
 MAX_EMBED_BYTES = 450_000  # Keep below GitHub's 512 KB README render ceiling
+IGNORED_FILENAMES = {"readme.md", ".gitkeep"}
 
 
 def parse_doc_metadata(path: Path, text: str) -> tuple[str, str]:
@@ -16,10 +19,10 @@ def parse_doc_metadata(path: Path, text: str) -> tuple[str, str]:
     date_match = re.match(r"^(\d{4}-\d{2}-\d{2})-(.+)$", stem)
     if date_match:
         date_str = date_match.group(1)
-        fallback_title = date_match.group(2).replace("-", " ").title()
+        fallback_title = date_match.group(2).replace("-", " ").strip()
     else:
         date_str = ""
-        fallback_title = stem.replace("-", " ").replace("_", " ").title()
+        fallback_title = stem.strip()
 
     title = fallback_title
     for line in text.splitlines():
@@ -35,7 +38,18 @@ def build_archive_block() -> str:
     if not DOCS_DIR.exists():
         return "*No documents published yet.*"
 
-    md_files = sorted(DOCS_DIR.glob("*.md"), key=lambda p: p.name, reverse=True)
+    md_files = sorted(
+        (
+            p
+            for p in DOCS_DIR.iterdir()
+            if p.is_file()
+            and p.suffix.lower() == ".md"
+            and p.name.lower() not in IGNORED_FILENAMES
+        ),
+        key=lambda p: p.name.lower(),
+        reverse=True,
+    )
+
     if not md_files:
         return "*No documents published yet.*"
 
@@ -45,12 +59,13 @@ def build_archive_block() -> str:
     for md_path in md_files:
         raw_text = md_path.read_text(encoding="utf-8").lstrip("\ufeff").strip()
         date_str, title = parse_doc_metadata(md_path, raw_text)
-        rel_path = f"./documents/{md_path.name}"
+        encoded_rel_path = f"./documents/{quote(md_path.name)}"
+        safe_title = escape(title)
 
         if date_str:
-            summary_html = f"<strong>{date_str}</strong> — {title}"
+            summary_html = f"<strong>{escape(date_str)}</strong> — {safe_title}"
         else:
-            summary_html = f"<strong>{title}</strong>"
+            summary_html = f"<strong>{safe_title}</strong>"
 
         entry_size = len(raw_text.encode("utf-8"))
         if used_bytes + entry_size <= MAX_EMBED_BYTES:
@@ -59,13 +74,13 @@ def build_archive_block() -> str:
         else:
             body = (
                 f"*Inline rendering omitted to stay within GitHub's README size limit. "
-                f"Open the standalone file directly: [{md_path.name}]({rel_path}).*"
+                f"Open the standalone file directly: [{md_path.name}]({encoded_rel_path}).*"
             )
 
         block = (
             "<details>\n"
             f"<summary>{summary_html}</summary>\n\n"
-            f"> **Source File:** [`documents/{md_path.name}`]({rel_path})\n\n"
+            f"> **Source File:** [`documents/{md_path.name}`]({encoded_rel_path})\n\n"
             f"{body}\n\n"
             "</details>"
         )
