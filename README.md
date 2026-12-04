@@ -65,8 +65,6 @@ Template for adding a new document entry:
 <details>
 <summary><strong>YYYY-MM-DD</strong> — Document Title</summary>
 
-- **Category:** Topic / Area
-- **Attribution:** Author / Human-AI workflow (if applicable)
 - **Full Document:** [documents/YYYY-MM-DD-slug.md](./documents/YYYY-MM-DD-slug.md)
 
 **Summary:**
