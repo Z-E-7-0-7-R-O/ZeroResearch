@@ -6,66 +6,19 @@ A central archive of non-code documents, long-form posts, independent research n
 
 ## Overview
 
-This repository serves as a version-controlled archive for written work produced outside of standalone software repositories under [Z-E-7-0-7-R-O](https://github.com/Z-E-7-0-7-R-O). Its purpose is to organize long-form technical analyses, conceptual design notes, public post archives, and non-technical essays in a structured, chronological, and citable format.
+This repository serves as a version-controlled archive for written material maintained outside of standalone software repositories under [Z-E-7-0-7-R-O](https://github.com/Z-E-7-0-7-R-O). It contains technical analyses, conceptual design notes, archived public posts, and non-technical essays stored in plain Markdown for readability, version history, and verifiable Git commit timestamps.
 
-Unlike the software repositories on this profile, `ZeroResearch` contains no production source code. All entries are maintained in plain Markdown to ensure portability, readable diffs, and verifiable Git commit timestamps.
-
----
-
-## Repository Structure
-
-Documents are organized by primary subject area:
-
-```text
-ZeroResearch/
-├── cryptography/              # Cryptographic reviews, advisory analyses, and mathematical notes
-├── ai-and-prompt-systems/     # Notes on language model behavior, orchestration methods, and security testing
-├── computational-systems/     # Conceptual notes and writeups related to GPU, CUDA, and simulation work
-├── identity-and-philosophy/   # Essays on identity, cognition, personal frameworks, and philosophy
-├── posts/                     # Archived copies of public long-form posts (Reddit, forums, etc.)
-├── assets/                    # Supporting figures, diagrams, and reference files
-├── LICENSE
-└── README.md
-```
-
-Additional directories may be introduced as new subject areas are added.
-
----
-
-## Document Index
-
-A chronological index of published documents in this repository:
-
-| Date | Title | Category | File |
-| :--- | :--- | :--- | :--- |
-| 2026-12-04 | Forensic Cryptanalysis of the December 2026 Cryptographic Advisory (PP-26-4956) | `cryptography` | [2026-12-04-pp-26-4956-ecdlp-analysis.md](./cryptography/2026-12-04-pp-26-4956-ecdlp-analysis.md) |
-
-*(New entries are appended to this table upon publication.)*
+All standalone `.md` documents are stored in a single flat directory (`documents/`) and indexed below through expandable entries.
 
 ---
 
 ## Standards and Conventions
 
-To keep this archive consistent and verifiable across both technical and non-technical entries, documents follow three basic conventions:
+To keep this archive consistent across both technical and non-technical documents, entries follow three conventions:
 
-### 1. File Naming
-Files use an ISO date prefix followed by a lowercase hyphenated slug:
-
-```text
-YYYY-MM-DD-short-descriptive-topic.md
-```
-
-This keeps directories ordered chronologically and allows direct reference to when an entry was authored.
-
-### 2. Epistemic Boundaries
-Technical analyses aim to distinguish explicitly between:
-- **Publicly verifiable records** (e.g., published advisories, public Git commits, peer-reviewed papers, or primary statements).
-- **Inferences and hypotheses** (e.g., constraint-based models or theoretical interpretations where primary source material is incomplete or non-public).
-
-Non-technical essays under `identity-and-philosophy/` represent personal reflections and conceptual viewpoints rather than empirical claims.
-
-### 3. Human-AI Attribution
-Some documents in this archive are developed through structured human-AI analytical workflows (primarily with Google Gemini models). Where an AI model contributed to drafting, mathematical modeling, or analysis, that collaboration and the underlying framing are stated directly rather than omitted.
+1. **File Naming:** All documents inside `documents/` use an ISO date prefix followed by a lowercase hyphenated slug (`YYYY-MM-DD-short-descriptive-topic.md`) to maintain chronological ordering.
+2. **Epistemic Boundaries:** Technical entries distinguish between publicly verifiable records (advisories, public Git commits, published papers) and theoretical models or inferences where primary sources are non-public. Non-technical entries represent personal reflections and conceptual viewpoints rather than empirical claims.
+3. **Human-AI Attribution:** Where a document is produced through a structured human-AI analytical workflow (such as with Google Gemini models), the model and analytical framing are noted directly.
 
 ---
 
@@ -84,6 +37,40 @@ Software and computational implementations referenced in parts of this archive a
 
 ## Usage and Citation
 
-- Readers referencing a specific version of a document should link to its permanent Git commit URL rather than the moving `main` branch.
-- Corrections, factual errata, or technical critiques on any document can be opened via the repository's [Issues](https://github.com/Z-E-7-0-7-R-O/ZeroResearch/issues) tab.
-- Licensing terms for this repository are specified in the [LICENSE](./LICENSE) file.
+- When citing a specific version of a document, reference its permanent Git commit URL rather than the moving `main` branch.
+- Corrections, errata, or technical critiques may be submitted through the [Issues](https://github.com/Z-E-7-0-7-R-O/ZeroResearch/issues) tab.
+- Licensing terms are specified in the [LICENSE](./LICENSE) file.
+
+---
+
+## Document Archive
+
+Click any entry below to expand its metadata, summary, and direct document link.
+
+<details>
+<summary><strong>2026-12-04</strong> — Forensic Cryptanalysis of the December 2026 Cryptographic Advisory (PP-26-4956)</summary>
+
+- **Category:** Cryptography / Security Analysis
+- **Attribution:** Human-AI analytical workflow (Google Gemini 4 Neon)
+- **Full Document:** [documents/2026-12-04-pp-26-4956-ecdlp-analysis.md](./documents/2026-12-04-pp-26-4956-ecdlp-analysis.md)
+
+**Summary:**
+Constraint-based examination of the December 2, 2026 NSA/CISA/ONCD cryptographic advisory (`PP-26-4956`), separating it from Anthropic's November 30 lattice publications and evaluating four candidate attack surfaces against 256-bit elliptic curve cryptography (`P-256`, `Curve25519`, `secp256k1`, and ~255-bit pairing subgroups).
+
+</details>
+
+<!--
+Template for adding a new document entry:
+
+<details>
+<summary><strong>YYYY-MM-DD</strong> — Document Title</summary>
+
+- **Category:** Topic / Area
+- **Attribution:** Author / Human-AI workflow (if applicable)
+- **Full Document:** [documents/YYYY-MM-DD-slug.md](./documents/YYYY-MM-DD-slug.md)
+
+**Summary:**
+Brief factual summary of the document.
+
+</details>
+-->
