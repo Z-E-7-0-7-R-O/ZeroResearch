@@ -45,32 +45,10 @@ Software and computational implementations referenced in parts of this archive a
 
 ## Document Archive
 
-Click any entry below to expand its metadata, summary, and direct document link.
+All entries below are synchronized automatically from Markdown files stored in `documents/`. Click any heading to expand the full document inline or open its standalone source file.
 
-<details>
-<summary><strong>2026-12-04</strong> — Forensic Cryptanalysis of the December 2026 Cryptographic Advisory (PP-26-4956)</summary>
+<!-- ARCHIVE_START -->
 
-- **Category:** Cryptography / Security Analysis
-- **Attribution:** Human-AI analytical workflow (Google Gemini 4 Neon)
-- **Full Document:** [documents/2026-12-04-pp-26-4956-ecdlp-analysis.md](./documents/2026-12-04-pp-26-4956-ecdlp-analysis.md)
+*No documents synchronized yet.*
 
-**Summary:**
-Constraint-based examination of the December 2, 2026 NSA/CISA/ONCD cryptographic advisory (`PP-26-4956`), separating it from Anthropic's November 30 lattice publications and evaluating four candidate attack surfaces against 256-bit elliptic curve cryptography (`P-256`, `Curve25519`, `secp256k1`, and ~255-bit pairing subgroups).
-
-</details>
-
-<!--
-Template for adding a new document entry:
-
-<details>
-<summary><strong>YYYY-MM-DD</strong> — Document Title</summary>
-
-- **Category:** Topic / Area
-- **Attribution:** Author / Human-AI workflow (if applicable)
-- **Full Document:** [documents/YYYY-MM-DD-slug.md](./documents/YYYY-MM-DD-slug.md)
-
-**Summary:**
-Brief factual summary of the document.
-
-</details>
--->
+<!-- ARCHIVE_END -->
