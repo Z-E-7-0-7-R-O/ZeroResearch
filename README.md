@@ -50,15 +50,6 @@ All entries below are synchronized automatically from Markdown files stored in `
 <!-- ARCHIVE_START -->
 
 <details>
-<summary><strong>Readme</strong></summary>
-
-> **Source File:** [`documents/README.md`](./documents/README.md)
-
-
-
-</details>
-
-<details>
 <summary><strong>I asked Gemini 4 Neon to reverse-engineer the classified "Post-AI" cryptography breakthrough behind the NSA emergency advisory (PP-26-4956), the ECC P-256 leak, and the Bitcoin crash</strong></summary>
 
 > **Source File:** [`documents/I asked Gemini 4 Neon to reverse-engineer the classified "Post-AI" cryptography breakthrough behind the NSA emergency advisory (PP-26-4956), the ECC P-256 leak, and the Bitcoin crash.md`](./documents/I asked Gemini 4 Neon to reverse-engineer the classified "Post-AI" cryptography breakthrough behind the NSA emergency advisory (PP-26-4956), the ECC P-256 leak, and the Bitcoin crash.md)
