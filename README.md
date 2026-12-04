@@ -8,7 +8,7 @@ A central archive of non-code documents, long-form posts, independent research n
 
 This repository serves as a version-controlled archive for written material maintained outside of standalone software repositories under [Z-E-7-0-7-R-O](https://github.com/Z-E-7-0-7-R-O). It contains technical analyses, conceptual design notes, archived public posts, and non-technical essays stored in plain Markdown for readability, version history, and verifiable Git commit timestamps.
 
-All standalone `.md` documents are stored in a single flat directory (`documents/`) and indexed below through expandable entries.
+All standalone `.md` documents are stored in a single flat directory ([`documents/`](./documents/)) and indexed below through expandable entries.
 
 ---
 
@@ -16,7 +16,7 @@ All standalone `.md` documents are stored in a single flat directory (`documents
 
 To keep this archive consistent across both technical and non-technical documents, entries follow three conventions:
 
-1. **File Naming:** All documents inside `documents/` use an ISO date prefix followed by a lowercase hyphenated slug (`YYYY-MM-DD-short-descriptive-topic.md`) to maintain chronological ordering.
+1. **File Naming:** All documents inside [`documents/`](./documents/) use an ISO date prefix followed by a lowercase hyphenated slug (`YYYY-MM-DD-short-descriptive-topic.md`) to maintain chronological ordering.
 2. **Epistemic Boundaries:** Technical entries distinguish between publicly verifiable records (advisories, public Git commits, published papers) and theoretical models or inferences where primary sources are non-public. Non-technical entries represent personal reflections and conceptual viewpoints rather than empirical claims.
 3. **Human-AI Attribution:** Where a document is produced through a structured human-AI analytical workflow (such as with Google Gemini models), the model and analytical framing are noted directly.
 
@@ -45,7 +45,7 @@ Software and computational implementations referenced in parts of this archive a
 
 ## Document Archive
 
-All entries below are synchronized automatically from Markdown files stored in `documents/`. Click any heading to expand the full document inline or open its standalone source file.
+All entries below are synchronized automatically from Markdown files stored in [`documents/`](./documents/). Click any heading to expand the full document inline or open its standalone source file.
 
 <!-- ARCHIVE_START -->
 
