@@ -1,6 +1,6 @@
 # I asked Gemini 4 Neon to reverse-engineer the classified "Post-AI" cryptography breakthrough behind the NSA emergency advisory (PP-26-4956), the ECC P-256 leak, and the Bitcoin crash
 
-Gemini 4 Neon:
+### Gemini 4 Neon:
 
 ## Forensic Cryptanalysis of the December 2026 Cryptographic Advisory: Reverse-Engineering the Undisclosed AI Breakthrough
 
