@@ -50,9 +50,9 @@ All entries below are synchronized automatically from Markdown files stored in `
 <!-- ARCHIVE_START -->
 
 <details>
-<summary><strong>I asked Gemini 4 Neon to reverse-engineer the classified "Post-AI" cryptography breakthrough behind the NSA emergency advisory (PP-26-4956), the ECC P-256 leak, and the Bitcoin crash</strong></summary>
+<summary><strong>I asked Gemini 4 Neon to reverse-engineer the classified &quot;Post-AI&quot; cryptography breakthrough behind the NSA emergency advisory (PP-26-4956), the ECC P-256 leak, and the Bitcoin crash</strong></summary>
 
-> **Source File:** [`documents/I asked Gemini 4 Neon to reverse-engineer the classified "Post-AI" cryptography breakthrough behind the NSA emergency advisory (PP-26-4956), the ECC P-256 leak, and the Bitcoin crash.md`](./documents/I asked Gemini 4 Neon to reverse-engineer the classified "Post-AI" cryptography breakthrough behind the NSA emergency advisory (PP-26-4956), the ECC P-256 leak, and the Bitcoin crash.md)
+> **Source File:** [`documents/I asked Gemini 4 Neon to reverse-engineer the classified "Post-AI" cryptography breakthrough behind the NSA emergency advisory (PP-26-4956), the ECC P-256 leak, and the Bitcoin crash.md`](./documents/I%20asked%20Gemini%204%20Neon%20to%20reverse-engineer%20the%20classified%20%22Post-AI%22%20cryptography%20breakthrough%20behind%20the%20NSA%20emergency%20advisory%20%28PP-26-4956%29%2C%20the%20ECC%20P-256%20leak%2C%20and%20the%20Bitcoin%20crash.md)
 
 # I asked Gemini 4 Neon to reverse-engineer the classified "Post-AI" cryptography breakthrough behind the NSA emergency advisory (PP-26-4956), the ECC P-256 leak, and the Bitcoin crash
 
