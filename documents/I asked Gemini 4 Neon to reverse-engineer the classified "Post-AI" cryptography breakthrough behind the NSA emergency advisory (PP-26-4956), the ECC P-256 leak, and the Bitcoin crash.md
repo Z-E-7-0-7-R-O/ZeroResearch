@@ -98,7 +98,7 @@ Precedent already exists from 2026: on July 28, 2026, Anthropic's *Claude Mythos
 
 A non-generic algebraic walk or lattice-assisted relation finder over the raw bit/polynomial representation of `x`\-coordinates on `P-256` could bias collision distributions past the birthday bound `sqrt(n)`, eroding `P-256`'s security margin by tens of bits without requiring full sub-exponential index calculus.
 
-# Vector 4 (Alternative Hypothesis): Dramatic Quantum-Classical Hybrid Compression on P-256
+## Vector 4 (Alternative Hypothesis): Dramatic Quantum-Classical Hybrid Compression on P-256
 
 For completeness, a hybrid quantum-classical breakthrough must also be weighed against the evidence:
 
