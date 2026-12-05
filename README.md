@@ -45,12 +45,13 @@ Software and computational implementations referenced in parts of this archive a
 
 ## Document Archive
 
-Click any entry below to expand its metadata, summary, and direct document link.
+Click any entry below to expand its summary and direct links.
 
 <details>
-<summary><strong>2026-12-04</strong> — Forensic Cryptanalysis of the December 2026 Cryptographic Advisory (PP-26-4956)</summary>
+<summary><strong>2026-12-04</strong> — I asked Gemini 4 Neon to reverse-engineer the classified "Post-AI" cryptography breakthrough behind the NSA emergency advisory (PP-26-4956), the ECC P-256 leak, and the Bitcoin crash</summary>
 
 - **Full Document:** [documents/2026-12-04-pp-26-4956-ecdlp-analysis.md](./documents/2026-12-04-pp-26-4956-ecdlp-analysis.md)
+- **Reddit Post:** [https://www.reddit.com/r/accelerate/comments/1ycpm75/i_asked_gemini_4_neon_to_reverseengineer_the/](https://www.reddit.com/r/accelerate/comments/1ycpm75/i_asked_gemini_4_neon_to_reverseengineer_the/)
 
 **Summary:**
 Constraint-based examination of the December 2, 2026 NSA/CISA/ONCD cryptographic advisory (`PP-26-4956`), separating it from Anthropic's November 30 lattice publications and evaluating four candidate attack surfaces against 256-bit elliptic curve cryptography (`P-256`, `Curve25519`, `secp256k1`, and ~255-bit pairing subgroups).
@@ -64,6 +65,7 @@ Template for adding a new document entry:
 <summary><strong>YYYY-MM-DD</strong> — Document Title</summary>
 
 - **Full Document:** [documents/YYYY-MM-DD-slug.md](./documents/YYYY-MM-DD-slug.md)
+- **Reddit Post:** [https://www.reddit.com/...](https://www.reddit.com/...)
 
 **Summary:**
 Brief factual summary of the document.
