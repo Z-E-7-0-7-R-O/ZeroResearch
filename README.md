@@ -51,8 +51,8 @@ Click any entry below to expand its summary and direct links.
 <summary><strong>2026-12-04</strong> — I asked Gemini 4 Neon to reverse-engineer the classified "Post-AI" cryptography breakthrough behind the NSA emergency advisory (PP-26-4956), the ECC P-256 leak, and the Bitcoin crash</summary>
 
 - **Full Document:** [documents/2026-12-04-pp-26-4956-ecdlp-analysis.md](./documents/2026-12-04-pp-26-4956-ecdlp-analysis.md)
-- **Reddit Post (r/accelerate):** [https://www.reddit.com/r/accelerate/comments/1ycpm75/i_asked_gemini_4_neon_to_reverseengineer_the](https://www.reddit.com/r/accelerate/comments/1ycpm75/i_asked_gemini_4_neon_to_reverseengineer_the)
-- **Reddit Post (r/PromptEngineering):** [https://www.reddit.com/r/PromptEngineering/comments/1ycrhc0/i_asked_gemini_4_neon_to_reverseengineer_the/](https://www.reddit.com/r/PromptEngineering/comments/1ycrhc0/i_asked_gemini_4_neon_to_reverseengineer_the/)
+- **Reddit Post (r/accelerate):** [https://www.reddit.com/r/accelerate/s/Cwo95BrrHQ](https://www.reddit.com/r/accelerate/s/Cwo95BrrHQ)
+- **Reddit Post (r/PromptEngineering):** [https://www.reddit.com/r/PromptEngineering/s/WFuzRQioNW](https://www.reddit.com/r/PromptEngineering/s/WFuzRQioNW)
 
 **Summary:**
 Constraint-based examination of the December 2, 2026 NSA/CISA/ONCD cryptographic advisory (`PP-26-4956`), separating it from Anthropic's November 30 lattice publications and evaluating four candidate attack surfaces against 256-bit elliptic curve cryptography (`P-256`, `Curve25519`, `secp256k1`, and ~255-bit pairing subgroups).
@@ -63,7 +63,7 @@ Constraint-based examination of the December 2, 2026 NSA/CISA/ONCD cryptographic
 <summary><strong>2026-12-05</strong> — Part 2: A former Silicon Valley Fortune 500 gov contractor asked under my post if the NSA backdoored ECC P-256. I asked Gemini 4 Neon to break down the math of planted backdoors vs. NOBUS collapse</summary>
 
 - **Full Document:** [documents/2026-12-05-p256-backdoor-nobus-analysis.md](./documents/2026-12-05-p256-backdoor-nobus-analysis.md)
-- **Reddit Post (r/accelerate):** [https://www.reddit.com/r/accelerate/comments/1ydhtsy/part_2_a_former_silicon_valley_fortune_500_gov](https://www.reddit.com/r/accelerate/comments/1ydhtsy/part_2_a_former_silicon_valley_fortune_500_gov)
+- **Reddit Post (r/accelerate):** [https://www.reddit.com/r/accelerate/s/GXFTdQWwKN](https://www.reddit.com/r/accelerate/s/GXFTdQWwKN)
 
 **Summary:**
 Mathematical follow-up examining whether the December 2026 `ECC P-256` advisory could reflect a planted backdoor or an AI rediscovery of a previously known weakness. Covers `Dual_EC_DRBG` trapdoor mechanics and why `PP-26-4956` is inconsistent with an RNG backdoor, `SHA-1` seed rejection sampling (`BADA55`), hidden isogeny walks, Solinas prime polynomial lifting (`f(2^32)`), the 2015–2026 `NOBUS` collapse hypothesis, and two falsifiable criteria—the cross-curve Scope Test (`Curve25519` / `BLS12-381`) and the Bayesian density test (`ρ`)—for distinguishing planted flaws from overlooked vulnerabilities.
