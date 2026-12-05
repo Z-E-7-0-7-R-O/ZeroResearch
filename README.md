@@ -50,8 +50,6 @@ Click any entry below to expand its metadata, summary, and direct document link.
 <details>
 <summary><strong>2026-12-04</strong> — Forensic Cryptanalysis of the December 2026 Cryptographic Advisory (PP-26-4956)</summary>
 
-- **Category:** Cryptography / Security Analysis
-- **Attribution:** Human-AI analytical workflow (Google Gemini 4 Neon)
 - **Full Document:** [documents/2026-12-04-pp-26-4956-ecdlp-analysis.md](./documents/2026-12-04-pp-26-4956-ecdlp-analysis.md)
 
 **Summary:**
